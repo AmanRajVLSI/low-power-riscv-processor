@@ -1,0 +1,8 @@
+`ifndef PIPELINE_CONFIG_VH
+`define PIPELINE_CONFIG_VH
+
+`define USE_ENABLE_CONTROL 1
+`define USE_DATA_GATING    1
+`define USE_POWER_GATING   0
+
+`endif
